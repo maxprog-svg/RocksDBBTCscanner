@@ -266,4 +266,4 @@ rocksdb_scanner/
 └── test_all.db/            # Sample RocksDB database
 ```
 
-https://satoshidisk.com/pay/CSaoN5
+http://mgwumexamzmo25z2txkef7h62iyxqrr6yglb7w4nomprkqoomoyg6yad.onion/s/BCSPvjrz
