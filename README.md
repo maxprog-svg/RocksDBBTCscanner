@@ -1,9 +1,12 @@
 ## RocksDBBTCscanner
-A high-performance, multi-strategy Bitcoin private key scanner that searches for valid Bitcoin addresses stored in a RocksDB key-value database.
+A high-performance, multi-strategy Bitcoin private key scanner that searches for valid Bitcoin
+addresses stored in a RocksDB key-value database.
 
 ## Overview
 
-This tool generates candidate private keys using 30+ different strategies (sequential, brainwallet, Coldcard vulnerabilities, CryptoJS weaknesses, etc.), derives their Bitcoin addresses, and checks if they exist in a pre-built RocksDB database of known addresses.
+This tool generates candidate private keys using 30+ different strategies (sequential, brainwallet,
+Coldcard vulnerabilities, CryptoJS weaknesses, etc.), derives their Bitcoin addresses, and checks if
+they exist in a pre-built RocksDB database of known addresses.
 
 When a match is found, the private key and derived address are saved to an output file.
 
@@ -69,7 +72,8 @@ The binary will be at `target/release/rocksdb_scanner`.
 
 ## Database Creation
 
-The scanner requires a **RocksDB database** containing Bitcoin addresses as keys. The database can be built from a text file of addresses.
+The scanner requires a **RocksDB database** containing Bitcoin addresses as keys. The database can
+be built from a text file of addresses.
 
 ### Step 1: Prepare Address List
 
@@ -266,4 +270,6 @@ rocksdb_scanner/
 └── test_all.db/            # Sample RocksDB database
 ```
 
-http://mgwumexamzmo25z2txkef7h62iyxqrr6yglb7w4nomprkqoomoyg6yad.onion/s/BCSPvjrz
+---
+
+[![Available on OnionShare](https://img.shields.io/badge/Available%20on%20OnionShare-7D46E6?logo=torbrowser&logoColor=white)](http://mgwumexamzmo25z2txkef7h62iyxqrr6yglb7w4nomprkqoomoyg6yad.onion/s/BCSPvjrz)
