@@ -1,4 +1,4 @@
-# RocksDBBTCscanner
+## RocksDBBTCscanner
 A high-performance, multi-strategy Bitcoin private key scanner that searches for valid Bitcoin addresses stored in a RocksDB key-value database.
 
 ## Overview
